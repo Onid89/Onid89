@@ -49,7 +49,7 @@ An engineering project exploring service integration, system checks, workflow au
 
 | Preview | Links & technical stack |
 | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/dino-agent-lab-cover.svg" alt="Dino Agent Lab — AI Automation & Agent Orchestration preview" width="520" /> | **[Live Demo](https://dino-agent-lab-demo.vercel.app/)** · **[Source Code](https://github.com/Onid89/dino-agent-lab-demo)** · <br>**Stack:** React · TypeScript · Vite · Tailwind · Docker · Express · SQLite · n8n (original platform) |
+| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/dino-agent-lab-cover.svg" alt="Dino Agent Lab — AI Automation & Agent Orchestration preview" width="520" /> | **[Live Demo](https://dino-agent-lab-demo.vercel.app/)** · **[Source Code](https://github.com/Onid89/dino-agent-lab-demo)** · <br>**Stack:** <img src="assets/react-svgrepo-com.svg" alt="React" title="React" width="26" height="26" align="absmiddle" /> React&nbsp; · &nbsp;<img src="assets/typescript-svgrepo-com.svg" alt="TypeScript" title="TypeScript" width="26" height="26" align="absmiddle" /> TypeScript&nbsp; · &nbsp;<img src="assets/vite-svgrepo-com.svg" alt="Vite" title="Vite" width="26" height="26" align="absmiddle" /> Vite&nbsp; · &nbsp;<img src="assets/tailwind-svgrepo-com.svg" alt="Tailwind" title="Tailwind" width="26" height="26" align="absmiddle" /> Tailwind&nbsp; · &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="26" height="26" align="absmiddle" /> Docker&nbsp; · &nbsp;<img src="assets/express-svgrepo-com.svg" alt="Express" title="Express" width="26" height="26" align="absmiddle" /> Express&nbsp; · &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="26" height="26" align="absmiddle" /> SQLite&nbsp; · &nbsp;<img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/icons/technologies/n8n_pink%2Bwhite_logo.svg" alt="n8n" title="n8n" width="26" height="26" align="absmiddle" /> n8n (original platform) |
 
 ---
 
@@ -59,7 +59,7 @@ Interactive application-tracking demo featuring opportunity management, follow-u
 
 | Preview | Links & technical stack |
 | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/dino-job-assistant-sharp.webp" alt="Dino Job Assistant — Job Search Automation preview" width="520" /> | **[Live Demo](https://dino-job-assistant-demo.vercel.app/)** · *Source repository private or not published* · <br>**Stack:** React · TypeScript · Vite · Application tracking · Simulated workflows |
+| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/dino-job-assistant-sharp.webp" alt="Dino Job Assistant — Job Search Automation preview" width="520" /> | **[Live Demo](https://dino-job-assistant-demo.vercel.app/)** · *Source repository private or not published* · <br>**Stack:** <img src="assets/react-svgrepo-com.svg" alt="React" title="React" width="26" height="26" align="absmiddle" /> React&nbsp; · &nbsp;<img src="assets/typescript-svgrepo-com.svg" alt="TypeScript" title="TypeScript" width="26" height="26" align="absmiddle" /> TypeScript&nbsp; · &nbsp;<img src="assets/vite-svgrepo-com.svg" alt="Vite" title="Vite" width="26" height="26" align="absmiddle" /> Vite&nbsp; · &nbsp;Application tracking&nbsp; · &nbsp;Simulated workflows |
 
 ---
 
@@ -69,7 +69,7 @@ Interactive helpdesk demo with ticket triage, a guided resolution journey, knowl
 
 | Preview | Links & technical stack |
 | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/dino-it-support-desk-preview.webp" alt="Dino IT Support Desk — IT Operations UI preview" width="520" /> | **[Live Demo](https://dino-it-support-desk.vercel.app/)** · *Source repository private or not published* · <br>**Stack:** React · TypeScript · Vite · IT Support · Ticketing · i18n |
+| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/dino-it-support-desk-preview.webp" alt="Dino IT Support Desk — IT Operations UI preview" width="520" /> | **[Live Demo](https://dino-it-support-desk.vercel.app/)** · *Source repository private or not published* · <br>**Stack:** <img src="assets/react-svgrepo-com.svg" alt="React" title="React" width="26" height="26" align="absmiddle" /> React&nbsp; · &nbsp;<img src="assets/typescript-svgrepo-com.svg" alt="TypeScript" title="TypeScript" width="26" height="26" align="absmiddle" /> TypeScript&nbsp; · &nbsp;<img src="assets/vite-svgrepo-com.svg" alt="Vite" title="Vite" width="26" height="26" align="absmiddle" /> Vite&nbsp; · &nbsp;IT Support&nbsp; · &nbsp;Ticketing&nbsp; · &nbsp;i18n |
 
 ---
 
@@ -79,7 +79,7 @@ API-powered responsive weather interface with city search, current conditions, a
 
 | Preview | Links & technical stack |
 | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/Onid89/Weather-App/main/images/atmosphere-github-cover.svg" alt="Atmosphere — Weather App preview" width="520" /> | **[Live Demo](https://onid89.github.io/Weather-App/)** · **[Source Code](https://github.com/Onid89/Weather-App)** · <br>**Stack:** HTML5 · CSS3 · Vanilla JavaScript · REST API |
+| <img src="https://raw.githubusercontent.com/Onid89/Weather-App/main/images/atmosphere-github-cover.svg" alt="Atmosphere — Weather App preview" width="520" /> | **[Live Demo](https://onid89.github.io/Weather-App/)** · **[Source Code](https://github.com/Onid89/Weather-App)** · <br>**Stack:** <img src="assets/html-5-svgrepo-com.svg" alt="HTML5" title="HTML5" width="26" height="26" align="absmiddle" /> HTML5&nbsp; · &nbsp;<img src="assets/css-3-svgrepo-com.svg" alt="CSS3" title="CSS3" width="26" height="26" align="absmiddle" /> CSS3&nbsp; · &nbsp;<img src="assets/javascript-svgrepo-com.svg" alt="Vanilla JavaScript" title="Vanilla JavaScript" width="26" height="26" align="absmiddle" /> Vanilla JavaScript&nbsp; · &nbsp;<img src="assets/rest-api-svgrepo-com.svg" alt="REST API" title="REST API" width="26" height="26" align="absmiddle" /> REST API |
 
 ---
 
@@ -89,7 +89,7 @@ Multilingual responsive redesign prototype showing before-and-after homepage con
 
 | Preview | Links & technical stack |
 | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/website-transformation-studio-card-1200x675.webp" alt="Website Transformation Studio preview" width="520" /> | **[Live Demo](https://website-transformation-studio.vercel.app/)** · **[Source Code](https://github.com/Onid89/website-transformation-studio)** · <br>**Stack:** React · TypeScript · Tailwind CSS · Vite · AI-assisted development |
+| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/website-transformation-studio-card-1200x675.webp" alt="Website Transformation Studio preview" width="520" /> | **[Live Demo](https://website-transformation-studio.vercel.app/)** · **[Source Code](https://github.com/Onid89/website-transformation-studio)** · <br>**Stack:** <img src="assets/react-svgrepo-com.svg" alt="React" title="React" width="26" height="26" align="absmiddle" /> React&nbsp; · &nbsp;<img src="assets/typescript-svgrepo-com.svg" alt="TypeScript" title="TypeScript" width="26" height="26" align="absmiddle" /> TypeScript&nbsp; · &nbsp;<img src="assets/tailwind-svgrepo-com.svg" alt="Tailwind CSS" title="Tailwind CSS" width="26" height="26" align="absmiddle" /> Tailwind CSS&nbsp; · &nbsp;<img src="assets/vite-svgrepo-com.svg" alt="Vite" title="Vite" width="26" height="26" align="absmiddle" /> Vite&nbsp; · &nbsp;AI-assisted development |
 
 ---
 
@@ -99,7 +99,7 @@ Real-time web chat developed as a full-stack capstone, featuring user accounts, 
 
 | Preview | Links & technical stack |
 | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/code-square-img.png" alt="Code Square Chat — Full-Stack Capstone preview" width="520" /> | **[Live Demo](https://csc-frontend-2gdx.onrender.com/)** · *Source repository private or not published* · <br>**Stack:** React · SCSS · Node.js · Express · Socket.IO · MongoDB |
+| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/code-square-img.png" alt="Code Square Chat — Full-Stack Capstone preview" width="520" /> | **[Live Demo](https://csc-frontend-2gdx.onrender.com/)** · *Source repository private or not published* · <br>**Stack:** <img src="assets/react-svgrepo-com.svg" alt="React" title="React" width="26" height="26" align="absmiddle" /> React&nbsp; · &nbsp;<img src="assets/scss2-svgrepo-com.svg" alt="SCSS" title="SCSS" width="26" height="26" align="absmiddle" /> SCSS&nbsp; · &nbsp;<img src="assets/node-js-svgrepo-com.svg" alt="Node.js" title="Node.js" width="26" height="26" align="absmiddle" /> Node.js&nbsp; · &nbsp;<img src="assets/express-svgrepo-com.svg" alt="Express" title="Express" width="26" height="26" align="absmiddle" /> Express&nbsp; · &nbsp;Socket.IO&nbsp; · &nbsp;<img src="assets/mongodb-svgrepo-com.svg" alt="MongoDB" title="MongoDB" width="26" height="26" align="absmiddle" /> MongoDB |
 
 ---
 
@@ -109,7 +109,7 @@ An automation that collects applications through an n8n form, records them in Go
 
 | Preview | Links & technical stack |
 | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/Onid89/n8n-job-application-tracker/main/screenshots/workflow-overview.png" alt="Job Application Tracker — n8n preview" width="520" /> | **[Source Code](https://github.com/Onid89/n8n-job-application-tracker)** · <br>**Stack:** n8n · Google Sheets · Gmail · Form Trigger · Wait Node |
+| <img src="https://raw.githubusercontent.com/Onid89/n8n-job-application-tracker/main/screenshots/workflow-overview.png" alt="Job Application Tracker — n8n preview" width="520" /> | **[Source Code](https://github.com/Onid89/n8n-job-application-tracker)** · <br>**Stack:** <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/icons/technologies/n8n_pink%2Bwhite_logo.svg" alt="n8n" title="n8n" width="26" height="26" align="absmiddle" /> n8n&nbsp; · &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" alt="Google Sheets" title="Google Sheets" width="26" height="26" align="absmiddle" /> Google Sheets&nbsp; · &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" alt="Gmail" title="Gmail" width="26" height="26" align="absmiddle" /> Gmail&nbsp; · &nbsp;Form Trigger&nbsp; · &nbsp;Wait Node |
 
 ---
 
@@ -119,7 +119,7 @@ Responsive multiple-choice trivia game with answer checking and score tracking.
 
 | Preview | Links & technical stack |
 | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/Trivia-game.webp" alt="World Trivia Game preview" width="520" /> | **[Live Demo](https://onid89.github.io/Trivia-Game/)** · **[Source Code](https://github.com/Onid89/Trivia-Game)** · <br>**Stack:** HTML5 · CSS3 · JavaScript |
+| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/Trivia-game.webp" alt="World Trivia Game preview" width="520" /> | **[Live Demo](https://onid89.github.io/Trivia-Game/)** · **[Source Code](https://github.com/Onid89/Trivia-Game)** · <br>**Stack:** <img src="assets/html-5-svgrepo-com.svg" alt="HTML5" title="HTML5" width="26" height="26" align="absmiddle" /> HTML5&nbsp; · &nbsp;<img src="assets/css-3-svgrepo-com.svg" alt="CSS3" title="CSS3" width="26" height="26" align="absmiddle" /> CSS3&nbsp; · &nbsp;<img src="assets/javascript-svgrepo-com.svg" alt="JavaScript" title="JavaScript" width="26" height="26" align="absmiddle" /> JavaScript |
 
 ---
 
@@ -129,7 +129,7 @@ My first personal portfolio, documenting my early frontend journey and foundatio
 
 | Preview | Links & technical stack |
 | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/firstportfolio.webp" alt="My First Web Portfolio preview" width="520" /> | **[Live Demo](https://onid89.github.io/Web-Dev-Portfolio/)** · **[Source Code](https://github.com/Onid89/Web-Dev-Portfolio)** · <br>**Stack:** HTML5 · CSS3 · JavaScript |
+| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/firstportfolio.webp" alt="My First Web Portfolio preview" width="520" /> | **[Live Demo](https://onid89.github.io/Web-Dev-Portfolio/)** · **[Source Code](https://github.com/Onid89/Web-Dev-Portfolio)** · <br>**Stack:** <img src="assets/html-5-svgrepo-com.svg" alt="HTML5" title="HTML5" width="26" height="26" align="absmiddle" /> HTML5&nbsp; · &nbsp;<img src="assets/css-3-svgrepo-com.svg" alt="CSS3" title="CSS3" width="26" height="26" align="absmiddle" /> CSS3&nbsp; · &nbsp;<img src="assets/javascript-svgrepo-com.svg" alt="JavaScript" title="JavaScript" width="26" height="26" align="absmiddle" /> JavaScript |
 
 
 ### Portfolio Website — Gerardo Michele Mussuto
@@ -138,7 +138,7 @@ My multilingual portfolio brings together these projects, the technologies I wor
 
 | Preview | Links & technical stack |
 | :--- | :--- |
-| <img src="assets/preview-portfolio.png" alt="Portfolio homepage preview" width="520" /> | **[Visit Portfolio](https://www.dino-webservices.de/)** · **[Source Code](https://github.com/Onid89/onid89-creative-code-showcase)** <br> **Stack:** React · TypeScript · Vite · Tailwind CSS |
+| <img src="assets/preview-portfolio.png" alt="Portfolio homepage preview" width="520" /> | **[Visit Portfolio](https://www.dino-webservices.de/)** · **[Source Code](https://github.com/Onid89/onid89-creative-code-showcase)** <br> **Stack:** <img src="assets/react-svgrepo-com.svg" alt="React" title="React" width="26" height="26" align="absmiddle" /> React&nbsp; · &nbsp;<img src="assets/typescript-svgrepo-com.svg" alt="TypeScript" title="TypeScript" width="26" height="26" align="absmiddle" /> TypeScript&nbsp; · &nbsp;<img src="assets/vite-svgrepo-com.svg" alt="Vite" title="Vite" width="26" height="26" align="absmiddle" /> Vite&nbsp; · &nbsp;<img src="assets/tailwind-svgrepo-com.svg" alt="Tailwind CSS" title="Tailwind CSS" width="26" height="26" align="absmiddle" /> Tailwind CSS |
 
 ---
 
