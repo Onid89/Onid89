@@ -1,15 +1,18 @@
-# 👋 Hi, I’m Gerardo!
+# 👋 Hi, I'm Gerardo!
 
-💻  Junior full stack web developer based in Berlin. 
+**Junior Full Stack Developer | AI Automation & IT Systems | Berlin, Germany**
 
-✨ Passionate about building clean, responsive, and user-friendly web applications.
+I build practical web applications and explore how **software, automation and AI-assisted development** can solve everyday problems. My work combines **React, TypeScript, Node.js, APIs and databases** with hands-on experience using **Docker, n8n and system monitoring tools**.
 
-🎭 With a background in the arts and performance, I bring creativity and attention to detail into my code.
+🚀 **What I'm building:** Projects such as **Dino Agent Lab**, **Dino Job Assistant** and **Dino IT Support Desk**, from application dashboards and workflow integrations to interactive portfolio demos. Where AI agents or external workflows are simulated, I clearly label them as demos.
 
-🚀 Currently exploring MERN stack, React, and Node.js, and always eager to learn new technologies.
+🎭 **My background:** Before moving into tech, I worked professionally in opera and theatre. That experience shaped my teamwork, discipline, creativity and attention to detail — qualities I now bring to development and troubleshooting.
 
-🔎 Open to collaborations, projects, and new opportunities.  
+🧠 **Currently growing in:** Full-stack engineering, AI automation, agent orchestration concepts and IT support. I enjoy learning by building, testing and improving real projects.
 
+🤝 **Open to opportunities:** Junior Full Stack / Frontend Developer, Junior AI Automation Developer and IT Support roles, as well as collaborations where I can learn and contribute.
+
+🌐 **[Portfolio](https://www.dino-webservices.de/)** · **[Dino Agent Lab — Live Demo](https://dino-agent-lab-demo.vercel.app/)**
 
 ## Contact
 | Mail | LinkedIn |
