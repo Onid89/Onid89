@@ -39,49 +39,107 @@
 
 ---
 
-##  My Projects
+## 🚀 Featured Projects
 
-### Portfolio - Gerardo Michele Mussuto
-| Preview | Links | Tech Stack |
-|:-------:|:-----:|:----------:|
-![Preview Screenshot](./assets/preview-portfolio.png) | [Demo](https://www.dino-webservices.de)<br><br>[Repo](https://github.com/Onid89/onid89-creative-code-showcase) | <img src="assets/react-svgrepo-com.svg" width="40"/> <img src="assets/tailwind-svgrepo-com.svg" width="40"/> <img src="assets/vite-svgrepo-com.svg" width="40"/> |
+These are the same projects presented on my [live portfolio](https://www.dino-webservices.de/), ordered to highlight **AI automation, IT support and full-stack development**. Portfolio demonstrations that use synthetic data or simulated workflows are labeled as such. Private application code is not linked as publicly available.
 
----
+### Dino Agent Lab — AI Automation & Agent Orchestration
 
-Weather App
+An engineering project exploring service integration, system checks, workflow automation and Telegram controls. The public **React + TypeScript** demo models agent pipelines, n8n-style workflows, monitoring, recovery, history and command previews with **fictional, simulated data**; the operational backend remains private.
 
-| Preview | Links | Technical Stack |
-|:-------:|:-----:| --------------- |
-![Preview Screenshot](./assets/Weather-App.png) | [Demo](https://onid89.github.io/Weather-App)<br><br>[Repo](https://github.com/Onid89/Weather-App) | <img src="assets/javascript-svgrepo-com.svg" width="40"/> <img src="assets/html-5-svgrepo-com.svg" width="40"/> <img src="assets/css-3-svgrepo-com.svg" width="40"/> |
-
+| Preview | Links & technical stack |
+| :--- | :--- |
+| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/dino-agent-lab-cover.svg" alt="Dino Agent Lab — AI Automation & Agent Orchestration preview" width="520" /> | **[Live Demo](https://dino-agent-lab-demo.vercel.app/)** · **[Source Code](https://github.com/Onid89/dino-agent-lab-demo)** · <br>**Stack:** React · TypeScript · Vite · Tailwind · Docker · Express · SQLite · n8n (original platform) |
 
 ---
 
-Opera Project
+### Dino Job Assistant — Job Search Automation
 
-| Preview | Links | Technical Stack |
-|:-------:|:-----:| --------------- |
+Interactive application-tracking demo featuring opportunity management, follow-ups and simulated AI-assisted workflows. Built to demonstrate product thinking, responsive interfaces and practical automation concepts; demo data is fictional.
 
----
-
-PokémonAPI
-
-| Preview | Links | Technical Stack |
-|:-------:|:-----:| --------------- |
+| Preview | Links & technical stack |
+| :--- | :--- |
+| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/dino-job-assistant-sharp.webp" alt="Dino Job Assistant — Job Search Automation preview" width="520" /> | **[Live Demo](https://dino-job-assistant-demo.vercel.app/)** · *Source repository private or not published* · <br>**Stack:** React · TypeScript · Vite · Application tracking · Simulated workflows |
 
 ---
 
-### GAMES
+### Dino IT Support Desk — IT Operations UI
 
-Trivia Game
-| Preview | Links | Technical Stack |
-|:-------:|:-----:| --------------- |
+Interactive helpdesk demo with ticket triage, a guided resolution journey, knowledge base, asset inventory and simulated support-copilot features. Includes multilingual UI and light/dark mode.
+
+| Preview | Links & technical stack |
+| :--- | :--- |
+| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/dino-it-support-desk-preview.webp" alt="Dino IT Support Desk — IT Operations UI preview" width="520" /> | **[Live Demo](https://dino-it-support-desk.vercel.app/)** · *Source repository private or not published* · <br>**Stack:** React · TypeScript · Vite · IT Support · Ticketing · i18n |
+
 ---
 
-### TOOLS
+### Atmosphere — Weather App
 
-Code Square Chat
+API-powered responsive weather interface with city search, current conditions, an animated weather aura, accessible status messages and motion-reduction support. This public frontend demo currently uses a browser-side WeatherAPI key, documented in its repository.
 
-| Preview | Links | Technical Stack |
-|:-------:|:-----:| --------------- |
+| Preview | Links & technical stack |
+| :--- | :--- |
+| <img src="https://raw.githubusercontent.com/Onid89/Weather-App/main/images/atmosphere-github-cover.svg" alt="Atmosphere — Weather App preview" width="520" /> | **[Live Demo](https://onid89.github.io/Weather-App/)** · **[Source Code](https://github.com/Onid89/Weather-App)** · <br>**Stack:** HTML5 · CSS3 · Vanilla JavaScript · REST API |
+
 ---
+
+### Website Transformation Studio
+
+Multilingual responsive redesign prototype showing before-and-after homepage concepts, improved messaging and simulated scores. Uses local deterministic logic; **no live AI API** is connected.
+
+| Preview | Links & technical stack |
+| :--- | :--- |
+| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/website-transformation-studio-card-1200x675.webp" alt="Website Transformation Studio preview" width="520" /> | **[Live Demo](https://website-transformation-studio.vercel.app/)** · **[Source Code](https://github.com/Onid89/website-transformation-studio)** · <br>**Stack:** React · TypeScript · Tailwind CSS · Vite · AI-assisted development |
+
+---
+
+### Code Square Chat — Full-Stack Capstone
+
+Real-time web chat developed as a full-stack capstone, featuring user accounts, group rooms, private messaging and a responsive interface. Demonstrates frontend–backend integration and WebSocket communication.
+
+| Preview | Links & technical stack |
+| :--- | :--- |
+| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/code-square-img.png" alt="Code Square Chat — Full-Stack Capstone preview" width="520" /> | **[Live Demo](https://csc-frontend-2gdx.onrender.com/)** · *Source repository private or not published* · <br>**Stack:** React · SCSS · Node.js · Express · Socket.IO · MongoDB |
+
+---
+
+### Job Application Tracker — n8n
+
+An automation that collects applications through an n8n form, records them in Google Sheets, sends a confirmation email and schedules follow-up reminders. A practical example of service integration and data mapping.
+
+| Preview | Links & technical stack |
+| :--- | :--- |
+| <img src="https://raw.githubusercontent.com/Onid89/n8n-job-application-tracker/main/screenshots/workflow-overview.png" alt="Job Application Tracker — n8n preview" width="520" /> | **[Source Code](https://github.com/Onid89/n8n-job-application-tracker)** · <br>**Stack:** n8n · Google Sheets · Gmail · Form Trigger · Wait Node |
+
+---
+
+### World Trivia Game
+
+Responsive multiple-choice trivia game with answer checking and score tracking.
+
+| Preview | Links & technical stack |
+| :--- | :--- |
+| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/Trivia-game.webp" alt="World Trivia Game preview" width="520" /> | **[Live Demo](https://onid89.github.io/Trivia-Game/)** · **[Source Code](https://github.com/Onid89/Trivia-Game)** · <br>**Stack:** HTML5 · CSS3 · JavaScript |
+
+---
+
+### My First Web Portfolio
+
+My first personal portfolio, documenting my early frontend journey and foundational skills in semantic HTML, CSS and JavaScript.
+
+| Preview | Links & technical stack |
+| :--- | :--- |
+| <img src="https://raw.githubusercontent.com/Onid89/onid89-creative-code-showcase/main/public/images/firstportfolio.webp" alt="My First Web Portfolio preview" width="520" /> | **[Live Demo](https://onid89.github.io/Web-Dev-Portfolio/)** · **[Source Code](https://github.com/Onid89/Web-Dev-Portfolio)** · <br>**Stack:** HTML5 · CSS3 · JavaScript |
+
+
+### Portfolio Website — Gerardo Michele Mussuto
+
+My multilingual portfolio brings together these projects, the technologies I work with and my transition from opera performance to software development.
+
+| Preview | Links & technical stack |
+| :--- | :--- |
+| <img src="assets/preview-portfolio.png" alt="Portfolio homepage preview" width="520" /> | **[Visit Portfolio](https://www.dino-webservices.de/)** · **[Source Code](https://github.com/Onid89/onid89-creative-code-showcase)** <br> **Stack:** React · TypeScript · Vite · Tailwind CSS |
+
+---
+
+*Interested in my work? Explore the interactive demos or connect with me on [LinkedIn](https://www.linkedin.com/in/gerardo-michele-mussuto/).*
