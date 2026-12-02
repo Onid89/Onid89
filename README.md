@@ -16,25 +16,65 @@
 |:----:|:--------:|
 | <a href="mailto:dinomussuto89@gmail.com"><img src="assets/mail-svgrepo-com (1).svg" width="50" alt="Email Icon" /><br/>dinomussuto89@gmail.com</a> | <a href="www.linkedin.com/in/gerardo-michele-mussuto" target="_blank"><img src="assets/linkedin-svgrepo-com (1).svg" width="50" alt="LinkedIn Icon" /><br/>LinkedIn – Gerardo Michele Mussuto</a> |
 
-## Tech Stack
+## 🧰 Tech Stack & AI Automation Tools
 
-### Layout Design
+Technologies and tools I have used in training, personal projects, internships and practical experiments. Experience varies by technology; I am developing my skills as a **Junior Full Stack / AI Automation Developer**.
 
-| HTML5 | CSS3 | SASS | Tailwind | Bootstrap | Figma | React |
-|:-----:|:----:|:----:|:--------:|:---------:|:-----:|:-----:|     
-| <img src="assets/html-5-svgrepo-com.svg" width="40"/> | <img src="assets/css-3-svgrepo-com.svg" width="40"/> | <img src="assets/scss2-svgrepo-com.svg" width="40"/> | <img src="assets/tailwind-svgrepo-com.svg" width="40"/> | <img src="assets/bootstrap-4-logo-svgrepo-com.svg" width="40"/> | <img src="assets/figma-svgrepo-com.svg" width="40"/> | <img src="assets/react-svgrepo-com.svg" width="40"/> |
+### Frontend & UI
 
-### Frontend Development
+| HTML5 | CSS3 | JavaScript | TypeScript | React |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="assets/html-5-svgrepo-com.svg" alt="HTML5" title="HTML5" width="40" height="40" /> | <img src="assets/css-3-svgrepo-com.svg" alt="CSS3" title="CSS3" width="40" height="40" /> | <img src="assets/javascript-svgrepo-com.svg" alt="JavaScript" title="JavaScript" width="40" height="40" /> | <img src="assets/typescript-svgrepo-com.svg" alt="TypeScript" title="TypeScript" width="40" height="40" /> | <img src="assets/react-svgrepo-com.svg" alt="React" title="React" width="40" height="40" /> |
 
-| JavaScript | TypeScript | React | Git | Redux |
-|:----------:|:----------:|:-----:|:---:|:-----:|
-| <img src="assets/javascript-svgrepo-com.svg" width="40"/> | <img src="assets/typescript-svgrepo-com.svg" width="40"/> | <img src="assets/react-svgrepo-com.svg" width="40"/> | <img src="assets/git-svgrepo-com.svg" width="40"/> | <img src="assets/redux-logo-svgrepo-com.svg" width="40"/> |
+| Next.js | Vite | Tailwind CSS | Sass / SCSS | Bootstrap |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" width="40" height="40" /> | <img src="assets/vite-svgrepo-com.svg" alt="Vite" title="Vite" width="40" height="40" /> | <img src="assets/tailwind-svgrepo-com.svg" alt="Tailwind CSS" title="Tailwind CSS" width="40" height="40" /> | <img src="assets/scss2-svgrepo-com.svg" alt="Sass / SCSS" title="Sass / SCSS" width="40" height="40" /> | <img src="assets/bootstrap-4-logo-svgrepo-com.svg" alt="Bootstrap" title="Bootstrap" width="40" height="40" /> |
 
-### Backend Development
+| Figma |
+| :---: |
+| <img src="assets/figma-svgrepo-com.svg" alt="Figma" title="Figma" width="40" height="40" /> |
 
-| MongoDB | Node | Express | RestAPI |
-|:-------:|:----:|:-------:|:-------:|
-| <img src="assets/mongodb-svgrepo-com.svg" width="50"/> | <img src="assets/node-js-svgrepo-com.svg" width="50"/> | <img src="assets/express-svgrepo-com.svg" width="50"/> | <img src="assets/rest-api-svgrepo-com.svg" width="50"/> |
+
+### Backend, APIs & Databases
+
+Includes PHP/MySQL work on iCare, ASP.NET Core during my internship, and Express/SQLite in personal projects.
+
+| Node.js | Express | MongoDB | SQLite | MySQL |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="assets/node-js-svgrepo-com.svg" alt="Node.js" title="Node.js" width="40" height="40" /> | <img src="assets/express-svgrepo-com.svg" alt="Express" title="Express" width="40" height="40" /> | <img src="assets/mongodb-svgrepo-com.svg" alt="MongoDB" title="MongoDB" width="40" height="40" /> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="40" height="40" /> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="40" height="40" /> |
+
+| PHP | C# | ASP.NET Core | REST APIs | Socket.IO |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" title="PHP" width="40" height="40" /> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C#" title="C#" width="40" height="40" /> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg" alt="ASP.NET Core" title="ASP.NET Core" width="40" height="40" /> | <img src="assets/rest-api-svgrepo-com.svg" alt="REST APIs" title="REST APIs" width="40" height="40" /> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg" alt="Socket.IO" title="Socket.IO" width="40" height="40" /> |
+
+
+### DevOps, Systems & Developer Tools
+
+Practical experience ranges from local environments, hardware and troubleshooting to application deployment and containerized services.
+
+| Docker | Git | GitHub | Linux | Windows |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40" /> | <img src="assets/git-svgrepo-com.svg" alt="Git" title="Git" width="40" height="40" /> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="40" height="40" /> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40" /> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" alt="Windows" title="Windows" width="40" height="40" /> |
+
+| Bash | PowerShell | Postman | Jira | Vercel |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" alt="Bash" title="Bash" width="40" height="40" /> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" alt="PowerShell" title="PowerShell" width="40" height="40" /> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="Postman" title="Postman" width="40" height="40" /> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" alt="Jira" title="Jira" width="40" height="40" /> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" alt="Vercel" title="Vercel" width="40" height="40" /> |
+
+
+### 🤖 AI & Automation
+
+**AI-assisted development and workflow tools** — I use ChatGPT, OpenAI Codex and Claude to support planning, coding, debugging and iteration; n8n for workflow automation; Azure AI services in training. My public demos clearly distinguish simulated agent workflows from live AI integrations.
+
+| OpenAI Codex | Claude | ChatGPT | n8n | Azure AI |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="assets/codex-tool.svg" alt="OpenAI Codex" title="OpenAI Codex" width="40" height="40" /> | <img src="assets/claude-tool.svg" alt="Claude" title="Claude" width="40" height="40" /> | <img src="assets/chatgpt-tool.svg" alt="ChatGPT" title="ChatGPT" width="40" height="40" /> | <img src="assets/n8n-tool.svg" alt="n8n" title="n8n" width="40" height="40" /> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" alt="Azure AI" title="Azure AI" width="40" height="40" /> |
+
+| Vitest |
+| :---: |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitest/vitest-original.svg" alt="Vitest" title="Vitest" width="40" height="40" /> |
+
+
+**Selected practical applications:** [Dino Agent Lab](https://dino-agent-lab-demo.vercel.app/) (simulated agent pipelines and monitoring) · [Dino Job Assistant](https://dino-job-assistant-demo.vercel.app/) (application-management demo) · [n8n Job Application Tracker](https://github.com/Onid89/n8n-job-application-tracker) (form → Sheets → Gmail → follow-up).
 
 
 ---
